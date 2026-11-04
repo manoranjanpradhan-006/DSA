@@ -1,4 +1,4 @@
-package LogicSolving.LevelOne;
+package LogicSolving.PhaseOne.LevelOne;
 
 import java.util.Scanner;
 
